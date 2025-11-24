@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Роман Лебедев — Backend/Full-stack инженер. Проектирую и разрабатываю продвинутые веб-системы на Django/FastAPI с фокусом на мультиаренду, высокую нагрузку и сложную доменную логику.">
+    <meta name="keywords" content="Django, FastAPI, Backend, Full-stack, PostgreSQL, Redis, RabbitMQ, Celery, мультиаренда, ERP">
+    <meta name="author" content="Роман Лебедев">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Роман Лебедев — Backend/Full-stack инженер">
+    <meta property="og:description" content="Проектирую и разрабатываю продвинутые веб-системы на Django/FastAPI">
+    <meta property="og:url" content="https://example.com">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Роман Лебедев — Backend/Full-stack инженер">
+    <meta name="twitter:description" content="Проектирую и разрабатываю продвинутые веб-системы на Django/FastAPI">
+    
+    <!-- Favicon (placeholder) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>💼</text></svg>">
+    
+    <title>Роман Лебедев — Backend/Full-stack инженер</title>
+    
+    <link rel="stylesheet" href="./assets/styles.css">
+    
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Roman Lebedev",
+      "alternateName": "Роман Лебедев",
+      "jobTitle": "Backend/Full-stack Engineer",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ"
+      },
+      "knowsAbout": [
+        "Django",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
+        "Celery",
+        "Docker",
+        "Multi-tenancy",
+        "Full-text Search",
+        "Backend Development",
+        "API Development"
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- SVG Symbol Sprite -->
+    <svg style="display: none;" xmlns="http://www.w3.org/2000/svg">
+        <!-- Logo RL mark -->
+        <symbol id="logo-mark" viewBox="0 0 72 72" aria-label="RL ligature mark">
+            <path d="M36 4 C52 4 64 12 64 28 v12 c0 16-12 28-28 28S8 56 8 40 V28C8 12 20 4 36 4z" fill="#1F3A8A"/>
+            <path d="M24 20 h14 c6 0 10 4 10 10s-4 10-10 10H32 m0 0 l10 12" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 50 C28 46, 44 46, 54 50" fill="none" stroke="#FFB400" stroke-width="4" stroke-linecap="round"/>
+        </symbol>
+        
+        <symbol id="icon-code" viewBox="0 0 24 24">
+            <path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-database" viewBox="0 0 24 24">
+            <ellipse cx="12" cy="5" rx="9" ry="3" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3" stroke="currentColor" stroke-width="2" fill="none"/>
+        </symbol>
+        <symbol id="icon-search" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-server" viewBox="0 0 24 24">
+            <rect x="2" y="3" width="20" height="6" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+            <rect x="2" y="15" width="20" height="6" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+            <circle cx="6" cy="6" r="1" fill="currentColor"/>
+            <circle cx="6" cy="18" r="1" fill="currentColor"/>
+        </symbol>
+        <symbol id="icon-layers" viewBox="0 0 24 24">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-settings" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M12 1v6m0 6v6M23 12h-6m-6 0H1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-map" viewBox="0 0 24 24">
+            <path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-message" viewBox="0 0 24 24">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-github" viewBox="0 0 24 24">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2" fill="none"/>
+        </symbol>
+        <symbol id="icon-sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M12 1v2m0 18v2M23 12h-2M3 12H1m19.07-8.93l-1.41 1.41M6.34 17.66l-1.41 1.41m14.14 0l-1.41-1.41M6.34 6.34L4.93 4.93" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-moon" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-chevron-down" viewBox="0 0 24 24">
+            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+    </svg>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <a href="#hero" class="header__logo">
+                    <svg width="40" height="40" viewBox="0 0 72 72">
+                        <use href="#logo-mark"></use>
+                    </svg>
+                    <span class="header__logo-text">Roman Lebedev</span>
+                </a>
+                <nav class="header__nav">
+                    <a href="#services" class="header__nav-link">Услуги</a>
+                    <a href="#cases" class="header__nav-link">Кейсы</a>
+                    <a href="#pricing" class="header__nav-link">Цены</a>
+                    <a href="#faq" class="header__nav-link">FAQ</a>
+                    <a href="#contact" class="header__nav-link">Контакты</a>
+                </nav>
+                <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <svg class="theme-toggle__icon theme-toggle__icon--sun" width="20" height="20">
+                        <use href="#icon-sun"></use>
+                    </svg>
+                    <svg class="theme-toggle__icon theme-toggle__icon--moon" width="20" height="20">
+                        <use href="#icon-moon"></use>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Роман Лебедев</h1>
+                    <p class="hero__subtitle">Backend/Full-stack инженер</p>
+                    <p class="hero__description">
+                        Проектирую и разрабатываю <strong>умные ERP-модули</strong> и <strong>b2b-сервисы</strong> 
+                        на Django/FastAPI с фокусом на мультиаренду, высокую нагрузку и сложную доменную логику
+                    </p>
+                    <div class="hero__location">📍 Казахстан</div>
+                    <div class="hero__actions">
+                        <a href="#contact" class="btn btn--primary">Связаться</a>
+                        <button onclick="downloadResume()" class="btn btn--secondary">
+                            <svg width="18" height="18">
+                                <use href="#icon-download"></use>
+                            </svg>
+                            Скачать резюме (PDF)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats">
+                    <div class="stat-card">
+                        <div class="stat-card__value">7+</div>
+                        <div class="stat-card__label">лет в разработке</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__value">20+</div>
+                        <div class="stat-card__label">успешных проектов</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__value">99.9%</div>
+                        <div class="stat-card__label">uptime в проде</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__value">500K+</div>
+                        <div class="stat-card__label">строк кода</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section" id="services">
+            <div class="container">
+                <h2 class="section__title">Что я делаю</h2>
+                <div class="services">
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg width="32" height="32">
+                                <use href="#icon-code"></use>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Backend/API разработка</h3>
+                        <p class="service-card__text">Django/DRF и FastAPI для REST API, сложные бизнес-логики, интеграции</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg width="32" height="32">
+                                <use href="#icon-database"></use>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Архитектура БД</h3>
+                        <p class="service-card__text">PostgreSQL: проектирование схем, индексы, оптимизация запросов, миграции</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg width="32" height="32">
+                                <use href="#icon-search"></use>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Полнотекстовый поиск</h3>
+                        <p class="service-card__text">PostgreSQL FTS, триграммы, релевантность и производительность</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg width="32" height="32">
+                                <use href="#icon-server"></use>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Очереди и парсинг</h3>
+                        <p class="service-card__text">RabbitMQ, Celery: фоновые задачи, парсеры, обработка больших объёмов</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg width="32" height="32">
+                                <use href="#icon-layers"></use>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Мультиаренда (SaaS)</h3>
+                        <p class="service-card__text">Django-tenants: изолированные схемы, домены, надёжное масштабирование</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg width="32" height="32">
+                                <use href="#icon-settings"></use>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Админ-панели</h3>
+                        <p class="service-card__text">Кастомные Django Admin: nested inline, графики, удобные интерфейсы</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg width="32" height="32">
+                                <use href="#icon-map"></use>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Геосервисы</h3>
+                        <p class="service-card__text">Геокодирование, определение городов, автокомплит адресов, кэширование</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card__icon">
+                            <svg width="32" height="32">
+                                <use href="#icon-message"></use>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Telegram-боты</h3>
+                        <p class="service-card__text">Aiogram: трекинг, FSM, QR-скан, видео-отчёты, интеграция с бэкендом</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cases Section -->
+        <section class="section" id="cases">
+            <div class="container">
+                <h2 class="section__title">Кейсы и проекты</h2>
+                
+                <div class="cases">
+                    <!-- Case 1 -->
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <h3 class="case-card__title">E-commerce/Marketplace backend</h3>
+                            <button class="case-card__toggle" aria-label="Развернуть детали">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="case-card__preview">
+                            <p><strong>Проблема:</strong> комплексная каталожная модель, поиск, скидки, фильтры, городской таргетинг цен</p>
+                        </div>
+                        <div class="case-card__details">
+                            <div class="case-card__section">
+                                <h4>Решение</h4>
+                                <p>Django/DRF + FastAPI для парсеров, PostgreSQL + Redis, RabbitMQ/Celery для фоновых задач; FTS + триграммы; кэширование; Docker-инфра</p>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Стек</h4>
+                                <div class="case-card__stack">
+                                    <span class="tech-tag">Django/DRF</span>
+                                    <span class="tech-tag">FastAPI</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                    <span class="tech-tag">Redis</span>
+                                    <span class="tech-tag">RabbitMQ</span>
+                                    <span class="tech-tag">Celery</span>
+                                    <span class="tech-tag">Docker</span>
+                                </div>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Эффект</h4>
+                                <p>Стабильная работа и быстрая выдача, масштабируемая архитектура</p>
+                            </div>
+                            <!-- Mini chart placeholder -->
+                            <div class="case-card__chart">
+                                <svg viewBox="0 0 200 60" class="mini-chart">
+                                    <polyline points="10,50 40,30 70,35 100,15 130,20 160,10 190,5" 
+                                              fill="none" stroke="var(--accent-color)" stroke-width="2"/>
+                                    <text x="10" y="58" font-size="10" fill="var(--text-secondary)">Старт</text>
+                                    <text x="150" y="58" font-size="10" fill="var(--text-secondary)">Текущая нагрузка</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 2 -->
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <h3 class="case-card__title">Мультиарендная ERP для строительных смет</h3>
+                            <button class="case-card__toggle" aria-label="Развернуть детали">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="case-card__preview">
+                            <p><strong>Проблема:</strong> историчность смет, неизменяемые версии техкарт, накладные расходы, графики в админке</p>
+                        </div>
+                        <div class="case-card__details">
+                            <div class="case-card__section">
+                                <h4>Решение</h4>
+                                <p>Версии TechnicalCardVersion (снимки), Estimate со связями и оверхедами; кастомный админ с nested-инлайнами и мини-графиками; Excel-импорт пайплайн</p>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Стек</h4>
+                                <div class="case-card__stack">
+                                    <span class="tech-tag">Django</span>
+                                    <span class="tech-tag">django-tenants</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                    <span class="tech-tag">django-reversion</span>
+                                    <span class="tech-tag">Chart.js</span>
+                                    <span class="tech-tag">Celery</span>
+                                </div>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Эффект</h4>
+                                <p>Корректные исторические слепки, прозрачная калькуляция, удобная модерация данных</p>
+                            </div>
+                            <div class="case-card__chart">
+                                <svg viewBox="0 0 200 60" class="mini-chart">
+                                    <rect x="20" y="40" width="25" height="15" fill="var(--accent-color)" opacity="0.6"/>
+                                    <rect x="55" y="30" width="25" height="25" fill="var(--accent-color)" opacity="0.7"/>
+                                    <rect x="90" y="20" width="25" height="35" fill="var(--accent-color)" opacity="0.8"/>
+                                    <rect x="125" y="15" width="25" height="40" fill="var(--accent-color)" opacity="0.9"/>
+                                    <rect x="160" y="10" width="25" height="45" fill="var(--accent-color)"/>
+                                    <text x="10" y="58" font-size="9" fill="var(--text-secondary)">Версии</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 3 -->
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <h3 class="case-card__title">Геосервис на FastAPI</h3>
+                            <button class="case-card__toggle" aria-label="Развернуть детали">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="case-card__preview">
+                            <p><strong>Проблема:</strong> определение города по IP/координатам, автокомплит адресов, высокая скорость</p>
+                        </div>
+                        <div class="case-card__details">
+                            <div class="case-card__section">
+                                <h4>Решение</h4>
+                                <p>FastAPI-сервис с MaxMind GeoLite2 и Яндекс Геокодером, Redis-кэш, продуманная API-контрактность</p>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Стек</h4>
+                                <div class="case-card__stack">
+                                    <span class="tech-tag">FastAPI</span>
+                                    <span class="tech-tag">Redis</span>
+                                    <span class="tech-tag">Яндекс API</span>
+                                    <span class="tech-tag">MaxMind</span>
+                                    <span class="tech-tag">Docker</span>
+                                </div>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Эффект</h4>
+                                <p>Малые задержки, предсказуемые ответы, снижение нагрузки внешних API за счёт кэша</p>
+                            </div>
+                            <div class="case-card__chart">
+                                <svg viewBox="0 0 200 60" class="mini-chart">
+                                    <circle cx="50" cy="30" r="25" fill="var(--accent-color)" opacity="0.3"/>
+                                    <circle cx="50" cy="30" r="15" fill="var(--accent-color)" opacity="0.5"/>
+                                    <circle cx="50" cy="30" r="8" fill="var(--accent-color)"/>
+                                    <text x="90" y="25" font-size="11" fill="var(--text-secondary)">Кэш</text>
+                                    <text x="90" y="40" font-size="11" fill="var(--text-secondary)">~10ms</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 4 -->
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <h3 class="case-card__title">Экосистема Telegram-ботов для логистики</h3>
+                            <button class="case-card__toggle" aria-label="Развернуть детали">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="case-card__preview">
+                            <p><strong>Проблема:</strong> трекинг курьеров, QR-скан «work/pickup», видео-доказательства, балльная система</p>
+                        </div>
+                        <div class="case-card__details">
+                            <div class="case-card__section">
+                                <h4>Решение</h4>
+                                <p>Aiogram-боты, RabbitMQ как шина событий, Django-бэкенд (Orders, WorkUnits, Scores), FSM-состояния, уведомления по очередям</p>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Стек</h4>
+                                <div class="case-card__stack">
+                                    <span class="tech-tag">Aiogram</span>
+                                    <span class="tech-tag">Django</span>
+                                    <span class="tech-tag">RabbitMQ</span>
+                                    <span class="tech-tag">Redis</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                </div>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Эффект</h4>
+                                <p>Прозрачные процессы склада/доставки, автоматизация уведомлений и учёта работ</p>
+                            </div>
+                            <div class="case-card__chart">
+                                <svg viewBox="0 0 200 60" class="mini-chart">
+                                    <path d="M10,50 L50,20 L90,30 L130,10 L170,15" 
+                                          fill="none" stroke="var(--accent-color)" stroke-width="2" stroke-dasharray="5,5"/>
+                                    <circle cx="10" cy="50" r="4" fill="var(--accent-color)"/>
+                                    <circle cx="50" cy="20" r="4" fill="var(--accent-color)"/>
+                                    <circle cx="90" cy="30" r="4" fill="var(--accent-color)"/>
+                                    <circle cx="130" cy="10" r="4" fill="var(--accent-color)"/>
+                                    <circle cx="170" cy="15" r="4" fill="var(--accent-color)"/>
+                                    <text x="10" y="58" font-size="9" fill="var(--text-secondary)">События</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 5 -->
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <h3 class="case-card__title">Мультиязычный контент-портал</h3>
+                            <button class="case-card__toggle" aria-label="Развернуть детали">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="case-card__preview">
+                            <p><strong>Проблема:</strong> i18n, древовидные рубрики, редактор, быстрый поиск</p>
+                        </div>
+                        <div class="case-card__details">
+                            <div class="case-card__section">
+                                <h4>Решение</h4>
+                                <p>django-parler, CKEditor5, MPTT-категории, FTS + триграммы, миниатюры и валидации</p>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Стек</h4>
+                                <div class="case-card__stack">
+                                    <span class="tech-tag">Django</span>
+                                    <span class="tech-tag">django-parler</span>
+                                    <span class="tech-tag">CKEditor5</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                    <span class="tech-tag">MPTT</span>
+                                </div>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Эффект</h4>
+                                <p>Удобная редактура и релевантная выдача контента на нескольких языках</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 6 -->
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <h3 class="case-card__title">API-агрегатор для финтех-платформы</h3>
+                            <button class="case-card__toggle" aria-label="Развернуть детали">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="case-card__preview">
+                            <p><strong>Проблема:</strong> интеграция с 10+ банковскими API, нормализация данных, rate limiting, отказоустойчивость</p>
+                        </div>
+                        <div class="case-card__details">
+                            <div class="case-card__section">
+                                <h4>Решение</h4>
+                                <p>Единый FastAPI-шлюз с адаптерами под каждый банк, Circuit Breaker паттерн, Redis для rate limiting и кэша, webhook-обработка для асинхронных операций</p>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Стек</h4>
+                                <div class="case-card__stack">
+                                    <span class="tech-tag">FastAPI</span>
+                                    <span class="tech-tag">Redis</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                    <span class="tech-tag">RabbitMQ</span>
+                                    <span class="tech-tag">Docker</span>
+                                </div>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Эффект</h4>
+                                <p>Время подключения нового банка сокращено с 2 недель до 2 дней, 99.95% uptime, обработка 50K+ запросов/день</p>
+                            </div>
+                            <div class="case-card__chart">
+                                <svg viewBox="0 0 200 60" class="mini-chart">
+                                    <rect x="10" y="45" width="15" height="10" fill="var(--accent-color)" opacity="0.4"/>
+                                    <rect x="30" y="35" width="15" height="20" fill="var(--accent-color)" opacity="0.5"/>
+                                    <rect x="50" y="25" width="15" height="30" fill="var(--accent-color)" opacity="0.6"/>
+                                    <rect x="70" y="15" width="15" height="40" fill="var(--accent-color)" opacity="0.7"/>
+                                    <rect x="90" y="10" width="15" height="45" fill="var(--accent-color)" opacity="0.8"/>
+                                    <text x="10" y="58" font-size="9" fill="var(--text-secondary)">Кол-во банков</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 7 -->
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <h3 class="case-card__title">WMS для управления складом</h3>
+                            <button class="case-card__toggle" aria-label="Развернуть детали">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="case-card__preview">
+                            <p><strong>Проблема:</strong> учёт товаров, сканирование штрихкодов, инвентаризация, интеграция с 1С, мобильное приложение для кладовщиков</p>
+                        </div>
+                        <div class="case-card__details">
+                            <div class="case-card__section">
+                                <h4>Решение</h4>
+                                <p>Django REST API с JWT-авторизацией, WebSocket для real-time обновлений, Celery для фоновой синхронизации с 1С, мобильная PWA на React с поддержкой сканеров</p>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Стек</h4>
+                                <div class="case-card__stack">
+                                    <span class="tech-tag">Django</span>
+                                    <span class="tech-tag">Django Channels</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                    <span class="tech-tag">Celery</span>
+                                    <span class="tech-tag">Redis</span>
+                                    <span class="tech-tag">React</span>
+                                </div>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Эффект</h4>
+                                <p>Время инвентаризации сокращено на 70%, ошибки учёта снижены на 85%, мобильное приложение работает офлайн с последующей синхронизацией</p>
+                            </div>
+                            <div class="case-card__chart">
+                                <svg viewBox="0 0 200 60" class="mini-chart">
+                                    <line x1="20" y1="40" x2="50" y2="25" stroke="var(--accent-color)" stroke-width="3" opacity="0.6"/>
+                                    <line x1="50" y1="25" x2="80" y2="30" stroke="var(--accent-color)" stroke-width="3" opacity="0.7"/>
+                                    <line x1="80" y1="30" x2="110" y2="15" stroke="var(--accent-color)" stroke-width="3" opacity="0.8"/>
+                                    <line x1="110" y1="15" x2="140" y2="10" stroke="var(--accent-color)" stroke-width="3"/>
+                                    <circle cx="20" cy="40" r="4" fill="var(--accent-color)"/>
+                                    <circle cx="50" cy="25" r="4" fill="var(--accent-color)"/>
+                                    <circle cx="80" cy="30" r="4" fill="var(--accent-color)"/>
+                                    <circle cx="110" cy="15" r="4" fill="var(--accent-color)"/>
+                                    <circle cx="140" cy="10" r="4" fill="var(--accent-color)"/>
+                                    <text x="10" y="58" font-size="9" fill="var(--text-secondary)">Точность учёта</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 8 -->
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <h3 class="case-card__title">Платформа онлайн-бронирования отелей</h3>
+                            <button class="case-card__toggle" aria-label="Развернуть детали">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="case-card__preview">
+                            <p><strong>Проблема:</strong> управление номерным фондом, избежание двойных бронирований, пиковые нагрузки, интеграция с платёжными системами</p>
+                        </div>
+                        <div class="case-card__details">
+                            <div class="case-card__section">
+                                <h4>Решение</h4>
+                                <p>Django + PostgreSQL с пессимистичными блокировками, Redis для кэша доступности, Celery для email-уведомлений и отложенных платежей, Stripe/ЮKassa интеграция</p>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Стек</h4>
+                                <div class="case-card__stack">
+                                    <span class="tech-tag">Django</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                    <span class="tech-tag">Redis</span>
+                                    <span class="tech-tag">Celery</span>
+                                    <span class="tech-tag">Stripe</span>
+                                </div>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Эффект</h4>
+                                <p>Нулевые конфликты бронирований, обработка 1000+ бронирований/день, время отклика API <200ms, автоматизация уведомлений</p>
+                            </div>
+                            <div class="case-card__chart">
+                                <svg viewBox="0 0 200 60" class="mini-chart">
+                                    <rect x="15" y="35" width="30" height="20" fill="var(--accent-color)" opacity="0.5"/>
+                                    <rect x="50" y="25" width="30" height="30" fill="var(--accent-color)" opacity="0.6"/>
+                                    <rect x="85" y="15" width="30" height="40" fill="var(--accent-color)" opacity="0.7"/>
+                                    <rect x="120" y="10" width="30" height="45" fill="var(--accent-color)" opacity="0.8"/>
+                                    <rect x="155" y="5" width="30" height="50" fill="var(--accent-color)"/>
+                                    <text x="10" y="58" font-size="9" fill="var(--text-secondary)">Бронирования/мес</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 9 -->
+                    <div class="case-card">
+                        <div class="case-card__header">
+                            <h3 class="case-card__title">Real-time аналитический дашборд</h3>
+                            <button class="case-card__toggle" aria-label="Развернуть детали">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="case-card__preview">
+                            <p><strong>Проблема:</strong> агрегация метрик из разных источников, визуализация в реальном времени, тяжёлые вычисления, экспорт отчётов</p>
+                        </div>
+                        <div class="case-card__details">
+                            <div class="case-card__section">
+                                <h4>Решение</h4>
+                                <p>FastAPI + WebSocket для стриминга данных, TimescaleDB для временных рядов, Redis Streams для event processing, Pandas для агрегаций, Celery для генерации PDF/Excel отчётов</p>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Стек</h4>
+                                <div class="case-card__stack">
+                                    <span class="tech-tag">FastAPI</span>
+                                    <span class="tech-tag">WebSocket</span>
+                                    <span class="tech-tag">TimescaleDB</span>
+                                    <span class="tech-tag">Redis Streams</span>
+                                    <span class="tech-tag">Pandas</span>
+                                    <span class="tech-tag">Celery</span>
+                                </div>
+                            </div>
+                            <div class="case-card__section">
+                                <h4>Эффект</h4>
+                                <p>Данные обновляются каждую секунду, обработка 10K+ событий/сек, задержка вывода метрик <100ms, автоматические daily/weekly отчёты</p>
+                            </div>
+                            <div class="case-card__chart">
+                                <svg viewBox="0 0 200 60" class="mini-chart">
+                                    <polyline points="10,50 25,45 40,42 55,38 70,35 85,30 100,25 115,22 130,18 145,15 160,12 175,10 190,8" 
+                                              fill="none" stroke="var(--accent-color)" stroke-width="3"/>
+                                    <polyline points="10,50 25,45 40,42 55,38 70,35 85,30 100,25 115,22 130,18 145,15 160,12 175,10 190,8" 
+                                              fill="var(--accent-color)" opacity="0.2"/>
+                                    <text x="10" y="58" font-size="9" fill="var(--text-secondary)">Real-time метрики</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="section section--alt" id="pricing">
+            <div class="container">
+                <h2 class="section__title">Услуги и форматы работы</h2>
+                <p class="section__subtitle">Прозрачное ценообразование без скрытых платежей</p>
+                
+                <div class="pricing-cards">
+                    <div class="pricing-card">
+                        <div class="pricing-card__header">
+                            <div class="pricing-card__icon">🎯</div>
+                            <h3 class="pricing-card__title">Консультация</h3>
+                        </div>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__amount">от 15 000 ₽</span>
+                            <span class="pricing-card__period">за сессию</span>
+                        </div>
+                        <ul class="pricing-card__features">
+                            <li>Аудит архитектуры</li>
+                            <li>Выбор стека технологий</li>
+                            <li>Code review</li>
+                            <li>Оптимизация производительности</li>
+                            <li>Рекомендации по масштабированию</li>
+                        </ul>
+                        <div class="pricing-card__note">1-2 часа, онлайн/офлайн</div>
+                    </div>
+
+                    <div class="pricing-card pricing-card--featured">
+                        <div class="pricing-card__badge">Популярный</div>
+                        <div class="pricing-card__header">
+                            <div class="pricing-card__icon">🚀</div>
+                            <h3 class="pricing-card__title">Разработка MVP</h3>
+                        </div>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__amount">от 300 000 ₽</span>
+                            <span class="pricing-card__period">проект</span>
+                        </div>
+                        <ul class="pricing-card__features">
+                            <li>Проектирование архитектуры</li>
+                            <li>Backend на Django/FastAPI</li>
+                            <li>API + документация</li>
+                            <li>Базовая админ-панель</li>
+                            <li>Деплой + CI/CD настройка</li>
+                            <li>Поддержка 30 дней</li>
+                        </ul>
+                        <div class="pricing-card__note">4-6 недель разработки</div>
+                    </div>
+
+                    <div class="pricing-card">
+                        <div class="pricing-card__header">
+                            <div class="pricing-card__icon">⚡</div>
+                            <h3 class="pricing-card__title">Оптимизация</h3>
+                        </div>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__amount">от 80 000 ₽</span>
+                            <span class="pricing-card__period">неделя</span>
+                        </div>
+                        <ul class="pricing-card__features">
+                            <li>Профилирование запросов</li>
+                            <li>Оптимизация БД и индексов</li>
+                            <li>Настройка кэширования</li>
+                            <li>Рефакторинг узких мест</li>
+                            <li>Нагрузочное тестирование</li>
+                        </ul>
+                        <div class="pricing-card__note">Существующие системы</div>
+                    </div>
+
+                    <div class="pricing-card">
+                        <div class="pricing-card__header">
+                            <div class="pricing-card__icon">🔧</div>
+                            <h3 class="pricing-card__title">Поддержка</h3>
+                        </div>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__amount">от 60 000 ₽</span>
+                            <span class="pricing-card__period">месяц</span>
+                        </div>
+                        <ul class="pricing-card__features">
+                            <li>Багфиксы и доработки</li>
+                            <li>Мониторинг и алерты</li>
+                            <li>Обновления зависимостей</li>
+                            <li>Консультации по развитию</li>
+                            <li>SLA 24/7</li>
+                        </ul>
+                        <div class="pricing-card__note">Гибкие условия</div>
+                    </div>
+                </div>
+
+                <div class="pricing-note">
+                    <p><strong>💡 Индивидуальный подход:</strong> Точная оценка после обсуждения задачи. Возможна почасовая оплата, аванс 30-50%.</p>
+                    <p><strong>✅ Гарантии:</strong> NDA, чистый код, тесты, документация, техподдержка.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technologies Section -->
+        <section class="section" id="tech">
+            <div class="container">
+                <h2 class="section__title">Технологии и инструменты</h2>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <div class="tech-item__icon">🐍</div>
+                        <div class="tech-item__name">Python</div>
+                        <div class="tech-item__note">Основной язык</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">🎸</div>
+                        <div class="tech-item__name">Django</div>
+                        <div class="tech-item__note">DRF, tenants, admin</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">⚡</div>
+                        <div class="tech-item__name">FastAPI</div>
+                        <div class="tech-item__note">Микросервисы, парсеры</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">🐘</div>
+                        <div class="tech-item__name">PostgreSQL</div>
+                        <div class="tech-item__note">FTS, триграммы, JSONB</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">🔴</div>
+                        <div class="tech-item__name">Redis</div>
+                        <div class="tech-item__note">Кэш, очереди, сессии</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">🐰</div>
+                        <div class="tech-item__name">RabbitMQ</div>
+                        <div class="tech-item__note">Шина событий</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">🌿</div>
+                        <div class="tech-item__name">Celery</div>
+                        <div class="tech-item__note">Фоновые задачи</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">🐳</div>
+                        <div class="tech-item__name">Docker</div>
+                        <div class="tech-item__note">Compose, контейнеризация</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">🔧</div>
+                        <div class="tech-item__name">Git</div>
+                        <div class="tech-item__note">GitFlow, CI/CD</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">💬</div>
+                        <div class="tech-item__name">Aiogram</div>
+                        <div class="tech-item__note">Telegram боты</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">🗺️</div>
+                        <div class="tech-item__name">Geo APIs</div>
+                        <div class="tech-item__note">Яндекс, MaxMind</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-item__icon">📊</div>
+                        <div class="tech-item__name">SQL</div>
+                        <div class="tech-item__note">Оптимизация, индексы</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="section section--alt" id="process">
+            <div class="container">
+                <h2 class="section__title">Подход к работе</h2>
+                <div class="process">
+                    <div class="process-step">
+                        <div class="process-step__number">01</div>
+                        <h3 class="process-step__title">Discovery</h3>
+                        <p class="process-step__text">Анализирую задачу, уточняю требования, изучаю контекст и конкурентов</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">02</div>
+                        <h3 class="process-step__title">Архитектура</h3>
+                        <p class="process-step__text">Проектирую модели данных, API-контракты, схемы интеграций и очередей</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">03</div>
+                        <h3 class="process-step__title">Реализация</h3>
+                        <p class="process-step__text">Пишу чистый код, делаю code review, покрываю тестами критичные части</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">04</div>
+                        <h3 class="process-step__title">Нагрузка и тесты</h3>
+                        <p class="process-step__text">Профилирую запросы, оптимизирую индексы, проверяю на реальных данных</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">05</div>
+                        <h3 class="process-step__title">Прод и поддержка</h3>
+                        <p class="process-step__text">Настраиваю CI/CD, деплой, мониторинг; готов к техподдержке и доработкам</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section" id="testimonials">
+            <div class="container">
+                <h2 class="section__title">Отзывы</h2>
+                <p class="section__note">(Секция готовится — здесь будут реальные отзывы клиентов)</p>
+                <div class="testimonials">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__content">
+                            <p class="testimonial-card__text">
+                                «Роман быстро разобрался в нашей сложной доменной модели и спроектировал масштабируемое решение. 
+                                Версионирование работает идеально, админ-панель стала намного удобнее.»
+                            </p>
+                        </div>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__name">Placeholder Client #1</div>
+                            <div class="testimonial-card__position">CTO, ERP-проект</div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__content">
+                            <p class="testimonial-card__text">
+                                «Отличная работа с мультиарендой и производительностью. Система выдерживает пиковые нагрузки, 
+                                а поиск работает быстро даже на больших объёмах данных.»
+                            </p>
+                        </div>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__name">Placeholder Client #2</div>
+                            <div class="testimonial-card__position">Product Owner, Marketplace</div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__content">
+                            <p class="testimonial-card__text">
+                                «Профессиональный подход к интеграции Telegram-ботов с бэкендом. 
+                                RabbitMQ + Celery работают стабильно, курьеры довольны интерфейсом.»
+                            </p>
+                        </div>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__name">Placeholder Client #3</div>
+                            <div class="testimonial-card__position">Founder, Логистика</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="section section--alt" id="blog">
+            <div class="container">
+                <h2 class="section__title">Материалы и заметки</h2>
+                <div class="blog-cards">
+                    <article class="blog-card">
+                        <div class="blog-card__tag">Django</div>
+                        <h3 class="blog-card__title">Мультиязычность в Django: сравнение django-parler и modeltranslation</h3>
+                        <p class="blog-card__excerpt">
+                            Обзор подходов к i18n в Django-моделях, плюсы и минусы каждого решения, миграционные стратегии
+                        </p>
+                        <div class="blog-card__meta">Пример темы</div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-card__tag">PostgreSQL</div>
+                        <h3 class="blog-card__title">Полнотекстовый поиск в Postgres: FTS, триграммы и релевантность</h3>
+                        <p class="blog-card__excerpt">
+                            Практика внедрения поиска: tsvector, GIN-индексы, pg_trgm, ранжирование и оптимизация
+                        </p>
+                        <div class="blog-card__meta">Пример темы</div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-card__tag">Архитектура</div>
+                        <h3 class="blog-card__title">RabbitMQ и Celery: паттерны event-driven бэкенда</h3>
+                        <p class="blog-card__excerpt">
+                            Как организовать очереди, роутинг событий, retry-стратегии и мониторинг задач
+                        </p>
+                        <div class="blog-card__meta">Пример темы</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section" id="faq">
+            <div class="container">
+                <h2 class="section__title">Часто задаваемые вопросы</h2>
+                <div class="faq">
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Работаете удалённо или только в офисе?</h3>
+                            <button class="faq-item__toggle" aria-label="Развернуть ответ">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>Работаю преимущественно удалённо, что позволяет сотрудничать с клиентами из любых городов и стран. При необходимости возможны встречи в Казахстане или онлайн-созвоны в удобное время. Часовой пояс: UTC+6.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Сколько времени обычно занимает проект?</h3>
+                            <button class="faq-item__toggle" aria-label="Развернуть ответ">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>Зависит от масштаба:</p>
+                            <ul>
+                                <li><strong>MVP:</strong> 4-6 недель</li>
+                                <li><strong>Средний проект:</strong> 2-3 месяца</li>
+                                <li><strong>Сложная ERP-система:</strong> 4-6 месяцев</li>
+                            </ul>
+                            <p>Работаю итерациями: каждые 1-2 недели показываю результат и корректируем план.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Какой стек технологий вы рекомендуете для ERP?</h3>
+                            <button class="faq-item__toggle" aria-label="Развернуть ответ">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>Для большинства ERP-систем рекомендую:</p>
+                            <ul>
+                                <li><strong>Backend:</strong> Django + DRF (стабильность, админка из коробки)</li>
+                                <li><strong>БД:</strong> PostgreSQL (ACID, JSONB, полнотекстовый поиск)</li>
+                                <li><strong>Очереди:</strong> RabbitMQ + Celery (надёжная обработка задач)</li>
+                                <li><strong>Кэш:</strong> Redis (сессии, кэш, real-time)</li>
+                            </ul>
+                            <p>Для микросервисов добавляю FastAPI. Конкретный выбор зависит от требований к масштабу и нагрузке.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Можно ли начать с минимального функционала?</h3>
+                            <button class="faq-item__toggle" aria-label="Развернуть ответ">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>Да, именно так я и рекомендую! MVP-подход позволяет:</p>
+                            <ul>
+                                <li>Быстро проверить гипотезы (4-6 недель вместо 6 месяцев)</li>
+                                <li>Начать зарабатывать раньше</li>
+                                <li>Получить обратную связь от реальных пользователей</li>
+                                <li>Скорректировать вектор развития</li>
+                            </ul>
+                            <p>Проектирую архитектуру с запасом на рост, чтобы потом легко добавлять функции.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Что включает поддержка после запуска?</h3>
+                            <button class="faq-item__toggle" aria-label="Развернуть ответ">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>Первые 30 дней после запуска — бесплатная поддержка по багам, возникшим в ходе разработки.</p>
+                            <p><strong>Платная поддержка включает:</strong></p>
+                            <ul>
+                                <li>Мониторинг работы системы и алерты</li>
+                                <li>Исправление багов (SLA 24-48 часов)</li>
+                                <li>Обновление зависимостей и патчи безопасности</li>
+                                <li>Консультации по развитию</li>
+                                <li>Мелкие доработки в рамках лимита часов</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Работаете с NDA и договором?</h3>
+                            <button class="faq-item__toggle" aria-label="Развернуть ответ">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>Да, работаю официально:</p>
+                            <ul>
+                                <li>Подписываю NDA перед обсуждением деталей проекта</li>
+                                <li>Заключаем договор на оказание услуг</li>
+                                <li>Предоставляю документы для бухгалтерии</li>
+                                <li>Работаю как ИП или физлицо (в зависимости от юрисдикции)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-item__question">
+                            <h3>Можете ли вы взять на себя весь проект или только backend?</h3>
+                            <button class="faq-item__toggle" aria-label="Развернуть ответ">
+                                <svg width="24" height="24">
+                                    <use href="#icon-chevron-down"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="faq-item__answer">
+                            <p>Мой основной фокус — backend и архитектура, но могу организовать полный цикл:</p>
+                            <ul>
+                                <li><strong>Backend + API:</strong> делаю сам (Django/FastAPI)</li>
+                                <li><strong>Frontend:</strong> привлекаю проверенных специалистов (React/Vue)</li>
+                                <li><strong>DevOps:</strong> базовую настройку делаю сам, сложное — с DevOps-инженером</li>
+                                <li><strong>Дизайн:</strong> работаю с UI/UX дизайнерами из моей сети</li>
+                            </ul>
+                            <p>Беру на себя координацию и техническое лидерство проекта.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section section--alt" id="contact">
+            <div class="container">
+                <h2 class="section__title">Обсудим ваш проект?</h2>
+                <p class="section__subtitle">Отвечу в течение 24 часов</p>
+                
+                <div class="contact-wrapper">
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm">
+                            <div class="contact-form__group">
+                                <label for="name" class="contact-form__label">Ваше имя *</label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    class="contact-form__input" 
+                                    required
+                                    placeholder="Иван Петров"
+                                >
+                            </div>
+
+                            <div class="contact-form__group">
+                                <label for="email" class="contact-form__label">Email *</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    class="contact-form__input" 
+                                    required
+                                    placeholder="ivan@example.com"
+                                >
+                            </div>
+
+                            <div class="contact-form__group">
+                                <label for="telegram" class="contact-form__label">Telegram</label>
+                                <input 
+                                    type="text" 
+                                    id="telegram" 
+                                    name="telegram" 
+                                    class="contact-form__input" 
+                                    placeholder="@username"
+                                >
+                            </div>
+
+                            <div class="contact-form__group">
+                                <label for="message" class="contact-form__label">Расскажите о проекте *</label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    class="contact-form__textarea" 
+                                    required
+                                    rows="5"
+                                    placeholder="Опишите вашу задачу в нескольких предложениях: что нужно сделать, какие сроки, есть ли существующая система..."
+                                ></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn--primary contact-form__submit">
+                                Отправить заявку
+                            </button>
+
+                            <p class="contact-form__note">
+                                * Обязательные поля. Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.
+                            </p>
+
+                            <div class="contact-form__success" id="formSuccess">
+                                ✅ Спасибо! Ваше сообщение отправлено. Свяжусь с вами в ближайшее время.
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Quick Contact Links -->
+                    <div class="contact-sidebar">
+                        <h3 class="contact-sidebar__title">Или напишите напрямую:</h3>
+                        <div class="contact-links contact-links--vertical">
+                            <a href="#" class="contact-link" title="TODO: добавить ссылку на Telegram">
+                                <svg width="24" height="24">
+                                    <use href="#icon-message"></use>
+                                </svg>
+                                <span>Telegram</span>
+                            </a>
+                            <a href="#" class="contact-link" title="TODO: добавить email">
+                                <svg width="24" height="24">
+                                    <use href="#icon-mail"></use>
+                                </svg>
+                                <span>Email</span>
+                            </a>
+                            <a href="#" class="contact-link" title="TODO: добавить ссылку на LinkedIn">
+                                <svg width="24" height="24">
+                                    <use href="#icon-linkedin"></use>
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="#" class="contact-link" title="TODO: добавить ссылку на GitHub">
+                                <svg width="24" height="24">
+                                    <use href="#icon-github"></use>
+                                </svg>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-info__item">
+                                <strong>📍 Локация:</strong><br>
+                                Казахстан (UTC+6)
+                            </p>
+                            <p class="contact-info__item">
+                                <strong>⏰ Ответ:</strong><br>
+                                В течение 24 часов
+                            </p>
+                            <p class="contact-info__item">
+                                <strong>💼 Формат:</strong><br>
+                                Удалённо / Встречи онлайн
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <p>&copy; 2025 Роман Лебедев. Backend/Full-stack инженер</p>
+                <p class="footer__note">Сделано без фреймворков на чистом HTML/CSS/JS</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/app.js"></script>
+</body>
+</html>

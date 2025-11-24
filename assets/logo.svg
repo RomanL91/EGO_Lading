@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420">
+  <!-- Roman Lebedev — Logo Concept D (Ligature + Flow) -->
+  <!-- Palette: Indigo #1F3A8A, Amber #FFB400, Ink #111827, Slate #6B7280, White #FFFFFF -->
+
+  <defs>
+    <style>
+      .indigo { fill:#1F3A8A; }
+      .amber  { fill:#FFB400; }
+      .ink    { fill:#111827; }
+      .white  { fill:#FFFFFF; }
+      .slate  { fill:#6B7280; }
+      .word   { font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; }
+      .stroke-white { stroke:#FFFFFF; }
+      .stroke-amber { stroke:#FFB400; }
+      .stroke-indigo { stroke:#1F3A8A; }
+    </style>
+
+    <!-- ==============================
+         MARK: RL single-stroke ligature in shield
+         ============================== -->
+    <symbol id="logoD-mark" viewBox="0 0 72 72" aria-label="RL ligature mark">
+      <!-- shield -->
+      <path d="M36 4 C52 4 64 12 64 28 v12 c0 16-12 28-28 28S8 56 8 40 V28C8 12 20 4 36 4z" class="indigo"/>
+      <!-- single-stroke RL (white) -->
+      <path d="M24 20 h14 c6 0 10 4 10 10s-4 10-10 10H32
+               m0 0 l10 12" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- amber flow underline -->
+      <path d="M18 50 C28 46, 44 46, 54 50" fill="none" stroke="#FFB400" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- ==============================
+         HORIZONTAL WORDMARK
+         ============================== -->
+    <symbol id="logoD-horizontal" viewBox="0 0 520 92">
+      <use href="#logoD-mark" x="8" y="10" width="72" height="72"/>
+      <g class="word">
+        <text x="96" y="50" font-size="32" font-weight="800" class="ink">Roman <tspan fill="#1F3A8A">Lebedev</tspan></text>
+        <text x="96" y="74" font-size="13" class="slate">Backends • Tenants • Queues • Search • Geo</text>
+      </g>
+    </symbol>
+
+    <!-- DARK HORIZONTAL -->
+    <symbol id="logoD-horizontal-dark" viewBox="0 0 520 92">
+      <use href="#logoD-mark" x="8" y="10" width="72" height="72"/>
+      <g class="word">
+        <text x="96" y="50" font-size="32" font-weight="800" class="white">Roman <tspan fill="#FFB400">Lebedev</tspan></text>
+        <text x="96" y="74" font-size="13" fill="#D1D5DB">Backends • Tenants • Queues • Search • Geo</text>
+      </g>
+    </symbol>
+
+    <!-- ==============================
+         STACKED
+         ============================== -->
+    <symbol id="logoD-stacked" viewBox="0 0 200 200">
+      <use href="#logoD-mark" x="64" y="24" width="72" height="72"/>
+      <g class="word" text-anchor="middle">
+        <text x="100" y="132" font-size="24" font-weight="800" class="ink">Roman <tspan fill="#1F3A8A">Lebedev</tspan></text>
+        <text x="100" y="152" font-size="11" class="slate">Backend / Full‑stack</text>
+      </g>
+    </symbol>
+
+    <!-- ==============================
+         BADGE (compact for headers 44px)
+         ============================== -->
+    <symbol id="logoD-badge" viewBox="0 0 240 44">
+      <use href="#logoD-mark" x="0" y="0" width="44" height="44"/>
+      <g class="word">
+        <text x="56" y="30" font-size="22" font-weight="800" class="ink">Roman <tspan fill="#1F3A8A">Lebedev</tspan></text>
+      </g>
+    </symbol>
+
+  </defs>
+
+  <!-- Preview when opening the file directly -->
+  <rect x="0" y="0" width="820" height="420" fill="#F9FAFB"/>
+  <text x="24" y="32" font-size="16" class="word" fill="#6B7280">Preview — Concept D (use symbols by id)</text>
+  <use href="#logoD-horizontal" x="24" y="48" width="520" height="92"/>
+  <use href="#logoD-stacked" x="560" y="32" width="200" height="200"/>
+
+  <rect x="24" y="164" width="360" height="112" rx="10" fill="#111827"/>
+  <g transform="translate(32,176)">
+    <use href="#logoD-horizontal-dark" width="520" height="92"/>
+  </g>
+
+  <g transform="translate(24,300)">
+    <text x="0" y="14" font-size="12" class="word" fill="#6B7280">Badges:</text>
+    <use href="#logoD-badge" x="0" y="20" width="240" height="44"/>
+  </g>
+</svg>
